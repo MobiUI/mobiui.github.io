@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Produits — MobUI</title>
+  <meta name="description" content="Le catalogue des produits MobUI. Un seul disponible aujourd’hui : MobOS Launcher, en version dev-a3 (b0026).">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__banner" id="banner">
+      <p class="nav__banner-text">
+        <span class="nav__banner-tag">Catalogue</span>
+        <span class="nav__banner-msg">Un produit disponible · d’autres suivront</span>
+      </p>
+      <a class="nav__banner-link" href="mobos-launcher/">Voir MobOS <span aria-hidden="true">→</span></a>
+      <button class="nav__banner-x" id="bannerDismiss" type="button" aria-label="Masquer l’annonce">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6 18 18M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="nav__bar">
+      <div class="nav__inner">
+        <a class="nav__brand" href="../">
+          <span class="nav__brand-mark" aria-hidden="true">M</span>MobUI<span class="nav__brand-note"> / Produits</span><span class="visually-hidden">, retour en haut</span>
+        </a>
+        <nav class="nav__links" aria-label="Navigation principale">
+          <a href="./" aria-current="page">Produits</a>
+          <a href="../contact/">Contact</a>
+        </nav>
+        <a class="btn btn--outline btn--sm nav__cta" href="../assets/MobOS-launcher.apk" download>Télécharger</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="section page-head" id="haut" aria-labelledby="page-title">
+      <p class="mono-label">Catalogue MobUI</p>
+      <h1 id="page-title">Les produits MobUI.</h1>
+      <p class="page-head__lede">Un seul produit est disponible aujourd’hui. MobOS Launcher est un lanceur Android, pas une ROM : sa fiche dit précisément ce qu’il fait et ce qu’il ne fait pas.</p>
+      <nav class="process" aria-label="Dans cette page">
+        <a href="#disponible">01 · disponible</a>
+        <span aria-hidden="true">·</span>
+        <a href="#avenir">02 · à venir</a>
+      </nav>
+    </section>
+
+    <section class="section catalogue" id="disponible" aria-labelledby="catalogue-title">
+      <div class="section__inner">
+        <h2 id="catalogue-title" class="visually-hidden">Produits disponibles</h2>
+        <ol class="catalog">
+          <li class="catalog__item">
+            <div class="catalog__side">
+              <span class="catalog__num" aria-hidden="true">01</span>
+              <span class="version-pill"><span class="mono-label">Version</span> dev-a3 (b0026)</span>
+            </div>
+            <div class="catalog__body">
+              <h3>MobOS Launcher</h3>
+              <p>Un accueil Android calme et réglable. Trois fonds, sept palettes d’icônes, quatre styles d’heure, un dock à quatre places. Aucun compte, aucun root.</p>
+              <ul class="catalog__tags" aria-label="Caractéristiques">
+                <li>Lanceur</li><li>Android 8+</li><li>Sans compte</li>
+              </ul>
+            </div>
+            <div class="catalog__actions">
+              <a class="btn btn--pear" href="mobos-launcher/" data-celebrate>Voir la fiche <span class="btn__arrow" aria-hidden="true">→</span></a>
+              <a class="link" href="../assets/MobOS-launcher.apk" download data-celebrate>APK <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--band soon" id="avenir" aria-labelledby="soon-title">
+      <div class="section__inner soon__inner">
+        <p class="mono-label">À venir</p>
+        <h2 id="soon-title">La marque est plus grande que le premier produit.</h2>
+        <p>MobUI aura d’autres choses à proposer. Il n’y a rien à annoncer pour l’instant : pas de date, pas de promesse. Cette page sera mise à jour le jour où il y aura quelque chose de concret à montrer.</p>
+        <a class="link" href="../contact/">Écrire à MobUI <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" aria-label="Pied de page">
+    <div class="foot__marquee" aria-hidden="true">
+      <div class="foot__track">
+        <span>MobUI · MobOS Launcher · dev-a3 (b0026) · MobUI · MobOS Launcher · dev-a3 (b0026) ·&nbsp;</span>
+        <span>MobUI · MobOS Launcher · dev-a3 (b0026) · MobUI · MobOS Launcher · dev-a3 (b0026) ·&nbsp;</span>
+      </div>
+    </div>
+    <div class="foot__meta">
+      <p>MobUI est la marque. MobOS Launcher en est le premier produit.</p>
+      <a class="foot__link" href="#haut">Retour en haut <span aria-hidden="true">↑</span></a>
+    </div>
+    <p class="visually-hidden">Catalogue MobUI. Un seul produit disponible : MobOS Launcher, en version dev-a3 (b0026).</p>
+  </footer>
+</body>
+</html>

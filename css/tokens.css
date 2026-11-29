@@ -1,0 +1,140 @@
+/* Hallmark · tokens · theme: Hum · genre: playful · genre axes: light paper / rounded-sans / multi-accent
+ * Preserved from the MobOS demo: the M mark geometry and the launcher's real wallpaper colours.
+ * Introduced: cream Hum palette, pear/cyan/coral accents, Plus Jakarta Sans + JetBrains Mono.
+ * Every colour in styles.css resolves through a token below.
+ */
+
+:root {
+  /* ---- Paper, ink, neutrals (cream pulled toward pear-yellow, hue 95) ---- */
+  --color-paper:        oklch(97% 0.012 95);
+  --color-paper-2:      oklch(94% 0.016 95);
+  --color-paper-3:      oklch(91% 0.020 95);
+  --color-rule:         oklch(84% 0.014 95);
+  --color-neutral:      oklch(24% 0.012 250);
+  --color-muted:        oklch(28% 0.012 250);
+  --color-ink:          oklch(20% 0.012 250);
+  --color-ink-soft:     oklch(20% 0.012 250 / 0.88);
+  --color-nav-bg:       oklch(97% 0.012 95 / 0.94);
+
+  /* ---- Accents: pear owns actions, cyan owns links, coral is the one pop ---- */
+  --color-accent:       oklch(86% 0.18 95);
+  --color-accent-deep:  oklch(76% 0.16 95);
+  --color-accent-2:     oklch(66% 0.18 235);
+  --color-accent-3:     oklch(68% 0.24 18);
+  --color-accent-3-ink: oklch(48% 0.18 18);
+  --color-accent-num-ink: oklch(40% 0.11 80); /* chiffres sur la bande poire, ≥ 3:1 */
+  --color-mint:         oklch(80% 0.16 150);
+  --color-focus:        oklch(35% 0.16 250);
+  --color-hl:           oklch(86% 0.18 95 / 0.55);
+  --color-hl-cyan:      oklch(66% 0.18 235 / 0.42);
+  --color-hl-coral:     oklch(68% 0.24 18 / 0.38);
+
+  /* ---- Band tints: each accent owns its own surface, never a gradient between them ---- */
+  --color-band-pear:    oklch(96% 0.045 95);
+  --color-band-cyan:    oklch(96% 0.032 235);
+  --color-band-coral:   oklch(96% 0.028 18);
+  --color-banner:       oklch(45% 0.16 235);
+  --color-banner-ink:   oklch(97% 0.012 95);
+
+  /* ---- Elevation and interaction (named, never inline) ---- */
+  --color-btn-cast:     oklch(76% 0.20 95 / 0.45);
+  --color-shadow:       oklch(20% 0.012 250 / 0.10);
+  --color-shadow-lift:  oklch(20% 0.012 250 / 0.18);
+  --color-accent-ink:   oklch(20% 0.012 250);
+  --color-ink-2:        oklch(20% 0.012 250 / 0.88);
+  --color-rule-2:       oklch(78% 0.014 250);
+  --color-error:        oklch(58% 0.20 25);
+  --color-success:      oklch(60% 0.14 150);
+
+  /* ---- Wallpaper colours, converted from the launcher's real res/values/colors.xml ---- */
+  --color-wall-aurora-a: oklch(17.1% 0.017 257); /* #0B1017 */
+  --color-wall-aurora-b: oklch(27.7% 0.033 222); /* #142C34 */
+  --color-wall-night-a:  oklch(15.0% 0.016 266); /* #080B12 */
+  --color-wall-night-b:  oklch(22.5% 0.034 269); /* #151B2C */
+  --color-wall-dawn-a:   oklch(20.7% 0.017 203); /* #0E1A1B */
+  --color-wall-dawn-b:   oklch(30.8% 0.031 186); /* #1D3532 */
+  --color-wall-ciel-a:   oklch(85.9% 0.109 196); /* #6EE7E8 */
+  --color-wall-ciel-b:   oklch(58.6% 0.153 257); /* #3A7BD5 */
+  --color-wall-flamme-a: oklch(82.5% 0.115 56);  /* #FFB27A */
+  --color-wall-flamme-b: oklch(68.6% 0.216 4);   /* #FF4E8A */
+
+  /* ---- Icon palette colours, converted from res/values/styles.xml ---- */
+  --swatch-aurore-accent: oklch(85.9% 0.109 196); /* #6EE7E8 */
+  --swatch-aurore-ink:    oklch(96.5% 0.003 220); /* #F1F4F5 */
+  --swatch-nuit-accent:   oklch(72.8% 0.141 274); /* #8C9FFF */
+  --swatch-nuit-ink:      oklch(94.6% 0.026 276); /* #E8ECFF */
+  --swatch-aube-accent:   oklch(82.5% 0.115 56);  /* #FFB27A */
+  --swatch-aube-ink:      oklch(97.1% 0.020 65);  /* #FFF3E8 */
+  --swatch-menthe-accent: oklch(84.9% 0.126 160); /* #7CE7B2 */
+  --swatch-menthe-ink:    oklch(97.3% 0.021 163); /* #EAFBF2 */
+  --swatch-blanc:         oklch(100% 0 0);        /* #FFFFFF — palette réelle */
+
+  /* ---- Type: two families, no serif (Hum rule) ---- */
+  --font-display: "Plus Jakarta Sans", "Geist", ui-sans-serif, sans-serif;
+  --font-body:    "Plus Jakarta Sans", "Geist", ui-sans-serif, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+  --font-label:   var(--font-mono);
+
+  --text-xs:  0.6875rem;
+  --text-sm:  0.8rem;
+  --text-base: 1rem;
+  --text-md:  1.25rem;
+  --text-lg:  1.5625rem;
+  --text-xl:  1.9531rem;
+  --text-2xl: 2.4414rem;
+  --text-3xl: 3.0518rem;
+  --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-stage: clamp(3.5rem, 10vw, 7rem);
+
+  /* ---- Space: 4 pt scale ---- */
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs:  0.5rem;
+  --space-sm:  0.75rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 9rem;
+
+  /* ---- Shell and structural dimensions ---- */
+  --shell: 72rem;
+  --page-gutter: clamp(1rem, 4vw, 2rem);
+  --section-gap: clamp(4rem, 8vw, 7rem);
+  --banner-h: 2.75rem;
+  --bar-h: 4rem;
+  --size-control: 2.75rem;
+
+  /* ---- Radii: rounded theme, no square corners ---- */
+  --radius-card: 1.25rem;
+  --radius-input: 0.75rem;
+  --radius-pill: 999px;
+
+  /* ---- Elevation: one quiet layer, one lifted layer ---- */
+  --shadow-card:      0 12px 32px -16px var(--color-shadow-lift);
+  --shadow-card-lift: 0 18px 40px -18px var(--color-shadow-lift);
+  --shadow-hairline:  inset 0 0 0 1px var(--color-rule);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-press: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-active: 70ms;
+  --dur-micro: 140ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --dur-spin: 600ms;
+  --dur-breathe: 4s;
+  --dur-marquee: 32s;
+
+  /* ---- Stacking ---- */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 400;
+  --z-toast: 500;
+}
